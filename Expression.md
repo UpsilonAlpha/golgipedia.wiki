@@ -20,7 +20,7 @@ Stock solutions:
 
 1. 20x NPS
     Ammonium sulphate 66g/L
-    Potassium dihydrophosphate 136h/L
+    Potassium dihydrophosphate 136g/L
     Anhydrous sodium hydrophosphate 142g/L
 
 2. 50x 5052

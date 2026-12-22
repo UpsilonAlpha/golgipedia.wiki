@@ -50,7 +50,7 @@ Procedure
 3. Heat shock at 42C for 45 seconds
 4. Keep on ice for 5 mins
 5. Add 1mL LB and incubate for ~1 hour with shaking
-6. Spin down at ~17xg for 30 secs.
+6. Spin down at ~17000xg for 30 secs.
 7. Discard supernatant and resuspend pellet ~100uL
 8. Plate resuspended cells using a sterile spreader
 
