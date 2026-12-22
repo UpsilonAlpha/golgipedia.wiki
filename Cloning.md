@@ -61,24 +61,29 @@ Procedure
 ### Touchdown PCR
 
 For a 50uL reaction (all volumes can be halved):
-Q5 5x Reaction Buffer | 10uL
-10mM dNTPs            | 1uL
-10uM Forward primer   | 2.5uL
-10uM Reverse primer   | 2.5uL
-Q5 Polymerase         | 0.5uL
-Template              | <1000ng
-Nuclease-free water   | Up to 50uL
+
+| Reagent | Volume |
+|---------|--------|
+| Q5 5x Reaction Buffer | 10uL |
+| 10mM dNTPs | 1uL |
+| 10uM Forward primer | 2.5uL |
+| 10uM Reverse primer | 2.5uL |
+| Q5 Polymerase | 0.5uL |
+| Template | <1000ng |
+| Nuclease-free water | Up to 50uL |
 
 
-Step 1 | 98C | Initial denaturation                   |30 secs
-Step 2 | 98C | Denaturation                           |10 secs
-Step 3 | Tm* | Annealing (-1C per cycle for 5 cycles) |30 secs
-Step 4 | 72C | Extension                              |30 secs/kb
-Step 5 |     | Go to step 2, 35 times                 |
-Step 7 | 72C | Final extension                        |2 min
-Step 8 | 15C | Maintenence                            |FOREVER
+| Step | Temp | Action | Time |
+|------|------|--------|------|
+| 1 | 98C | Initial denaturation | 30 secs |
+| 2 | 98C | Denaturation | 10 secs |
+| 3 | Tm* | Annealing (-1C per cycle for 5 cycles) | 30 secs |
+| 4 | 72C | Extension | 30 secs/kb |
+| 5 |  | Go to step 2, 35 times |  |
+| 7 | 72C | Final extension | 2 min |
+| 8 | 15C | Maintenence | FOREVER |
 
-* This will be the annealing temperature for your primers
+\* This will be the annealing temperature for your primers
 
 
 When amplifying products > 6 kb, increase to 40–50 seconds/kb.
